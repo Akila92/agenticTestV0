@@ -1,0 +1,19 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Playwright
+playwright/.cache/
+
+# IDE / Claude
+.claude/
+
+# macOS
+.DS_Store
